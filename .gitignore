@@ -1,0 +1,40 @@
+# Claude
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ML model files (large binaries)
+ml-service/*.pkl
+
+# .NET
+dotnet-api/**/bin/
+dotnet-api/**/obj/
+dotnet-api/**/*.db
+dotnet-api/**/*.db-shm
+dotnet-api/**/*.db-wal
+*.user
+
+# Node / React
+react-frontend/node_modules/
+react-frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
